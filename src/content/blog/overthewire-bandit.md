@@ -3,7 +3,7 @@ title: "OverTheWire - Bandit"
 description: "Writeup for OverTheWire Bandit"
 pubDate: "April 05 2025"
 image: /image/blog-cover/bandit.gif
-imageSource: "https://www.tumblr.com/digitallyaesthetic/159702258249"
+imageSource: "https://lennsan.tumblr.com/image/148509534346"
 categories:
   - tech
 tags:
